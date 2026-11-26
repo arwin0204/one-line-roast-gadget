@@ -20,7 +20,7 @@ def main() -> None:
     if directory:
         os.makedirs(directory, exist_ok=True)
     with open(output_path, "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
+        f.write(LINE)
 
 
 if __name__ == "__main__":
